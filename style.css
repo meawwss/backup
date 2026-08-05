@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family={{fontFamily}}&family={{timerFont}}&display=swap');
+
+* {
+  font-family: var(--font-family), sans-serif !important;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+}
+
+.widget-canvas {
+  width: 1200px;
+  height: 800px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  font-family: var(--font-family);
+}
+
+.subathon-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+.subathon-card {
+  position: relative;
+  background: var(--timer-bg);
+  border-radius: 28px;
+  padding: 25px 48px;
+  min-width: 460px;
+  text-align: center;
+  border: var(--timer-stroke);
+}
+
+.subathon-badge {
+  position: absolute;
+  top: -35px;
+  left: 50%;
+  transform: translateX(-50%) rotate(var(--title-rotation-deg));
+  transform-origin: center;
+  background: var(--title-bg);
+  color: var(--title-color);
+  text-transform: var(--title-transform);
+  padding: 13px 24px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 1px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .12);
+  z-index: 2;
+  white-space: nowrap;
+}
+
+#countdown {
+  font-size: 64px;
+  font-weight: 700;
+  color: var(--timer-color);
+  line-height: 1;
+  font-family: var(--timer-font-family), sans-serif !important;
+}
+
+.info-card {
+  background: var(--infos-bg);
+  border-radius: 999px;
+  padding: 10px 20px;
+  width: 420px;
+  overflow: hidden;
+  border: var(--infos-stroke);
+}
+
+.info-scroll {
+  width: 100%;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    90deg,
+    transparent 0%,
+    black 15%,
+    black 85%,
+    transparent 100%
+  );
+}
+
+.info-track {
+  display: inline-flex;
+  gap: 14px;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 500;
+  align-items: center;
+}
+
+.info-track span {
+  color: var(--infos-text-color);
+}
+
+.info-track .green {
+  color: var(--infos-accent-color);
+  font-weight: 700;
+}
+
+.time-gain {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%) translateY(10px);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--infos-accent-color);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.time-gain.show {
+  animation: floatUp 1.2s ease-out forwards;
+}
+
+@keyframes floatUp {
+  0% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(10px);
+  }
+
+  20% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(-40px);
+  }
+}
+
+.subathon-card.pulse {
+  animation: pulseTimer 0.6s ease-out;
+}
+
+@keyframes pulseTimer {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  }
+
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(143, 227, 32, 0.5);
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+  }
+}
+
+@keyframes pulseTimer {
+  0% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(var(--pulse-glow-rgb), 0);
+  }
+
+  50% {
+    transform: scale(1.05);
+    box-shadow: 0 0 var(--pulse-glow-size) rgba(var(--pulse-glow-rgb), var(--pulse-glow-opacity));
+  }
+
+  100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(var(--pulse-glow-rgb), 0);
+  }
+}

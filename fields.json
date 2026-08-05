@@ -1,0 +1,233 @@
+{
+  "eventTitleText": {
+    "group": "💬 Event Title",
+    "type": "text",
+    "label": "Event Title",
+    "value": "SUBATHON"
+  },
+  "titleTransform": {
+    "group": "💬 Event Title",
+    "type": "dropdown",
+    "label": "Text Transformation",
+    "value": "uppercase",
+    "options": {
+      "lowercase": "Lowercase",
+      "none": "None",
+      "uppercase": "Uppercase"
+    }
+  },
+  "titleRotation": {
+    "group": "💬 Event Title",
+    "type": "slider",
+    "label": "Rotation (degres)",
+    "value": 2,
+    "min": -6,
+    "max": 6,
+    "step": 1,
+    "groupDesc": "Adjust the tilt of the badge (e.g., 2 for 2 degrees, -5 for -5 degrees)"
+  },
+  "commandSTART": {
+    "group": "✏️ Commands",
+    "type": "hidden",
+    "label": "!starttimer",
+    "value": ""
+  },
+  "commandSTOP": {
+    "group": "✏️ Commands",
+    "type": "hidden",
+    "label": "!stoptimer",
+    "value": ""
+  },
+  "commandSETTLE": {
+    "group": "✏️ Commands",
+    "type": "hidden",
+    "label": "!settimer <amount in seconds>",
+    "value": ""
+  },
+  "commandADD": {
+    "group": "✏️ Commands",
+    "type": "hidden",
+    "label": "!addtime <amount in seconds>",
+    "value": ""
+  },
+  "commandREMOVE": {
+    "group": "✏️ Commands",
+    "type": "hidden",
+    "label": "!removetime <amount in seconds>",
+    "value": ""
+  },
+  "fontFamily": {
+    "group": "🎨 Design",
+    "type": "googleFont",
+    "label": "Font",
+    "value": "Poppins"
+  },
+  "timerFont": {
+    "group": "🎨 Design",
+    "type": "googleFont",
+    "label": "Timer Font",
+    "value": "Poppins"
+  },
+  "hiddenTITLE": {
+    "group": "🎨 Design",
+    "type": "hidden",
+    "label": "TITLE DISPLAY OPTIONS",
+    "value": ""
+  },
+  "titleBg": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Title background color",
+    "value": "#8FE320"
+  },
+  "titleColor": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Title color",
+    "value": "#ffffff"
+  },
+  "hiddenTIMER": {
+    "group": "🎨 Design",
+    "type": "hidden",
+    "label": "TIMER DISPLAY OPTIONS",
+    "value": ""
+  },
+  "timerBg": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Timer background color",
+    "value": "#ffffff"
+  },
+  "timerStroke": {
+    "group": "🎨 Design",
+    "type": "slider",
+    "label": "Timer Stroke Width",
+    "value": 4,
+    "min": 0,
+    "max": 10,
+    "step": 1
+  },
+  "timerStrokeColor": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Timer stroke color",
+    "value": "#C9F0A3"
+  },
+  "timerColor": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Timer color",
+    "value": "#000000"
+  },
+  "hiddenINFOS": {
+    "group": "🎨 Design",
+    "type": "hidden",
+    "label": "INFOS DISPLAY OPTIONS",
+    "value": ""
+  },
+  "infosBg": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Infos background color",
+    "value": "#ffffff"
+  },
+  "infosStroke": {
+    "group": "🎨 Design",
+    "type": "slider",
+    "label": "Infos Stroke Width",
+    "value": 4,
+    "min": 0,
+    "max": 10,
+    "step": 1
+  },
+  "infosStrokeColor": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Infos stroke color",
+    "value": "#C9F0A3"
+  },
+  "infosTextColor": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Infos text color",
+    "value": "#000000"
+  },
+  "infosAccentColor": {
+    "group": "🎨 Design",
+    "type": "colorpicker",
+    "label": "Infos accent color",
+    "value": "#8FE320"
+  },
+  "pulseGlowColor": {
+    "group": "🎥 Animation",
+    "type": "colorpicker",
+    "label": "Pulse glow color",
+    "value": "#8FE320"
+  },
+  "pulseGlowOpacity": {
+    "group": "🎥 Animation",
+    "type": "slider",
+    "label": "Pulse glow opacity",
+    "value": 0.5,
+    "min": 0,
+    "max": 1,
+    "step": 0.1
+  },
+  "pulseGlowSize": {
+    "group": "🎥 Animation",
+    "type": "slider",
+    "label": "Pulse glow size",
+    "value": 25,
+    "min": 0,
+    "max": 80,
+    "step": 1
+  },
+  "subT1Seconds": {
+    "group": "⚙️ Event Settings",
+    "type": "number",
+    "label": "Sub T1 = seconds",
+    "value": 120
+  },
+  "subT2Seconds": {
+    "group": "⚙️ Event Settings",
+    "type": "number",
+    "label": "Sub T2 = seconds",
+    "value": 180
+  },
+  "subT3Seconds": {
+    "group": "⚙️ Event Settings",
+    "type": "number",
+    "label": "Sub T3 = seconds",
+    "value": 300
+  },
+  "advancedBits": {
+    "group": "⚙️ Event Settings",
+    "type": "number",
+    "label": "100 Bits = seconds",
+    "value": 60
+  },
+  "advancedDonos": {
+    "group": "⚙️ Event Settings",
+    "type": "number",
+    "label": "1€ Donation = seconds",
+    "value": 60
+  },
+  "trackSubs": {
+    "group": "📈 Tracker Settings",
+    "type": "checkbox",
+    "label": "Enable Subs",
+    "value": true
+  },
+  "trackBits": {
+    "group": "📈 Tracker Settings",
+    "type": "checkbox",
+    "label": "Enable Bits",
+    "value": true
+  },
+  "trackDonos": {
+    "group": "📈 Tracker Settings",
+    "type": "checkbox",
+    "label": "Enable Donations",
+    "value": true
+  }
+}
